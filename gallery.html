@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>India Tourist Gallery</title>
+<style>
+body {
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e0f7fa;
+}
+
+.header {
+    text-align:center;
+    padding:20px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Gallery grid: 3 per row */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns */
+    gap:15px;
+    padding:20px;
+}
+
+/* Gallery item */
+.gallery-item {
+    overflow: hidden;
+    border-radius:10px;
+    cursor:pointer;
+    transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+
+.gallery-item img {
+    width:100%;
+    height:350px; /* uniform height */
+    object-fit: cover; /* maintain aspect ratio, crop if needed */
+    display:block;
+}
+
+/* Responsive for tablets and mobile */
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr); /* 2 per row */
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr; /* 1 per row */
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="header">India Tourist Gallery</div>
+
+<div class="gallery">
+
+    <a href="states/Jammu&Kashmir.html" class="gallery-item">
+        <img src="images/warwan.jpg" alt="Jammu & Kashmir">
+    </a>
+<a href="states/Jammu&Kashmir.html" class="gallery-item">
+        <img src="images/daksum.jpg" alt="Jammu & Kashmir">
+    </a>
+<a href="states/ladakh.html" class="gallery-item">
+        <img src="images/nubra.jpg" alt="Ladakh">
+    </a>
+<a href="states/ladakh.html" class="gallery-item">
+        <img src="images/tsomoriri.jpg" alt="Ladakh">
+    </a>
+<a href="states/HP.html" class="gallery-item">
+        <img src="images/manali.jpg" alt="Himachal Pradesh">
+    </a>
+<a href="states/HP.html" class="gallery-item">
+        <img src="images/shimla.jpg" alt="Himachal Pradesh">
+    </a>
+<a href="states/Punjab.html" class="gallery-item">
+        <img src="images/goldentemple.jpg" alt="Punjab">
+    </a>
+<a href="states/Punjab.html" class="gallery-item">
+        <img src="images/jallian.avif" alt="Punjab">
+    </a>
+<a href="states/uttarakhand.html" class="gallery-item">
+        <img src="images/auli.jpg" alt="Uttarakhand">
+    </a>
+
+<a href="states/uttarakhand.html" class="gallery-item">
+        <img src="images/ranikhet.avif" alt="Uttarakhand">
+    </a>
+<a href="states/Haryana.html" class="gallery-item">
+        <img src="images/kurukshetra.jpg" alt="Haryana">
+    </a>
+<a href="states/Haryana.html" class="gallery-item">
+        <img src="images/pinjore.jpg" alt="Haryana">
+    </a>
+<a href="states/rajasthan.html" class="gallery-item">
+        <img src="images/hawamahal.jpg" alt="Rajasthan">
+    </a>
+<a href="states/rajasthan.html" class="gallery-item">
+        <img src="images/jaisalmer.jpg" alt="Rajasthan">
+    </a>
+<a href="states/Delhi.html" class="gallery-item">
+        <img src="images/redfort.jpg" alt="Delhi">
+    </a>
+<a href="states/Delhi.html" class="gallery-item">
+        <img src="images/qutubminar.jpg" alt="Delhi">
+    </a>
+<a href="states/up.html" class="gallery-item">
+        <img src="images/tajmahal.jpeg" alt="UP">
+    </a>
+<a href="states/up.html" class="gallery-item">
+        <img src="images/varanasi.jpg" alt="UP">
+    </a>
+<a href="states/gujarat.html" class="gallery-item">
+        <img src="images/statueofunity.jpg" alt="gujarat">
+    </a>
+<a href="states/gujarat.html" class="gallery-item">
+        <img src="images/rannofkutch.jpg" alt="gujarat">
+    </a>
+<a href="states/mp.html" class="gallery-item">
+        <img src="images/pachmarhi.jpg" alt="mp">
+    </a>
+
+<a href="states/mp.html" class="gallery-item">
+        <img src="images/mandu.avif" alt="mp">
+    </a>
+<a href="states/bihar.html" class="gallery-item">
+        <img src="images/glass.jpg" alt="bihar">
+    </a>
+<a href="states/bihar.html" class="gallery-item">
+        <img src="images/valmiki.avif" alt="bihar">
+    </a>
+<a href="states/wb.html" class="gallery-item">
+        <img src="images/darjeeling.jpg" alt="wb">
+    </a>
+<a href="states/wb.html" class="gallery-item">
+        <img src="images/bakkali.webp" alt="wb">
+    </a>
+<a href="states/jharkhand.html" class="gallery-item">
+        <img src="images/netarhat.webp" alt="jharkhand">
+    </a>
+<a href="states/jharkhand.html" class="gallery-item">
+        <img src="images/jonha.jpg" alt="jharkhand">
+    </a>
+<a href="states/chattisgarh.html" class="gallery-item">
+        <img src="images/chitrakote.jpg" alt="chattisgarh">
+    </a>
+<a href="states/chattisgarh.html" class="gallery-item">
+        <img src="images/tirathgarh.jpg" alt="chattisgarh">
+    </a>
+<a href="states/odisha.html" class="gallery-item">
+        <img src="images/hirakud.webp" alt="odisha">
+    </a>
+<a href="states/odisha.html" class="gallery-item">
+        <img src="images/chilika.jpg" alt="odisha">
+    </a>
+<a href="states/maharashtra.html" class="gallery-item">
+        <img src="images/gateway.jpg" alt="maharashtra">
+    </a>
+
+<a href="states/maharashtra.html" class="gallery-item">
+        <img src="images/lonavala.jpg" alt="maharashtra">
+    </a>
+<a href="states/goa.html" class="gallery-item">
+        <img src="images/bagabeach.jpg" alt="goa">
+    </a>
+<a href="states/goa.html" class="gallery-item">
+        <img src="images/dudhsagar.avif" alt="goa">
+    </a>
+<a href="states/telangana.html" class="gallery-item">
+        <img src="images/charminar.avif" alt="telangana">
+    </a>
+<a href="states/telangana.html" class="gallery-item">
+        <img src="images/golconda.jpg" alt="telangana">
+    </a>
+<a href="states/ap.html" class="gallery-item">
+        <img src="images/tirupati.jpg" alt="ap">
+    </a>
+<a href="states/ap.html" class="gallery-item">
+        <img src="images/araku.jpg" alt="ap">
+    </a>
+<a href="states/karnataka.html" class="gallery-item">
+        <img src="images/mysore.jpeg" alt="karnataka">
+    </a>
+<a href="states/karnataka.html" class="gallery-item">
+        <img src="images/coorg.webp" alt="karnataka">
+    </a>
+<a href="states/kerala.html" class="gallery-item">
+        <img src="images/munnar.jpg" alt="kerala">
+    </a>
+<a href="states/kerala.html" class="gallery-item">
+        <img src="images/varkala.jpg" alt="kerala">
+    </a>
+<a href="states/tamilnadu.html" class="gallery-item">
+        <img src="images/ooty.webp" alt="tamilnadu">
+    </a>
+<a href="states/tamilnadu.html" class="gallery-item">
+        <img src="images/hogenakkal.webp" alt="tamilnadu">
+    </a>
+<a href="states/sikkim.html" class="gallery-item">
+        <img src="images/gurudongmar.jpg" alt="sikkim">
+    </a>
+<a href="states/sikkim.html" class="gallery-item">
+        <img src="images/yumthang.jpg" alt="sikkim">
+    </a>
+<a href="states/meghalaya.html" class="gallery-item">
+        <img src="images/dawki.jpg" alt="meghalaya">
+    </a>
+<a href="states/meghalaya.html" class="gallery-item">
+        <img src="images/Mawlynnong.webp" alt="meghalaya">
+    </a>
+<a href="states/assam.html" class="gallery-item">
+        <img src="images/majuli.jpg" alt="assam">
+    </a>
+<a href="states/assam.html" class="gallery-item">
+        <img src="images/haflong.jpg" alt="assam">
+    </a>
+<a href="states/arp.html" class="gallery-item">
+        <img src="images/ziro.avif" alt="arp">
+    </a>
+<a href="states/arp.html" class="gallery-item">
+        <img src="images/selapass.avif" alt="arp">
+    </a>
+<a href="states/nagaland.html" class="gallery-item">
+        <img src="images/dzukou.jpg" alt="nagaland">
+    </a>
+<a href="states/nagaland.html" class="gallery-item">
+        <img src="images/khonoma.jpg" alt="nagaland">
+    </a>
+<a href="states/manipur.html" class="gallery-item">
+        <img src="images/loktak.webp" alt="manipur">
+    </a>
+<a href="states/manipur.html" class="gallery-item">
+        <img src="images/ukhrul.jpg" alt="manipur">
+    </a>
+<a href="states/mizoram.html" class="gallery-item">
+        <img src="images/vantawng.webp" alt="mizoram">
+    </a>
+<a href="states/mizoram.html" class="gallery-item">
+        <img src="images/reiek.jpg" alt="mizoram">
+    </a>
+<a href="states/tripura.html" class="gallery-item">
+        <img src="images/unakoti.jpg" alt="tripura">
+    </a>
+<a href="states/tripura.html" class="gallery-item">
+        <img src="images/neermahal.jpg" alt="tripura">
+    </a>
+
+    
+</div>
+
+</body>
+</html>

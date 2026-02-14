@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Josefin Sans', sans-serif;
+}
+
+/* HEADER WITH BACKGROUND IMAGE */
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: url("../images/Meghalaya.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* NAVBAR */
+nav{
+    width: 100%;
+    height: 15vh;
+    background: black;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    text-transform: uppercase;
+}
+
+nav .logo{
+    font-size: 12px;
+}
+
+nav .menu{
+    width: 25%;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav .menu a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT CENTERING */
+main{
+    width: 100%;
+    height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+/* TEXT STYLING */
+section h1{
+    font-size: 35px;
+}
+
+section h2{
+    font-size: 45px;
+    margin: 10px 0;
+}
